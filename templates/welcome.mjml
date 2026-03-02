@@ -1,0 +1,20 @@
+<mjml>
+  <mj-body background-color="#f4f4f4">
+    <mj-section background-color="#ffffff" padding="20px">
+      <mj-column>
+        <mj-text font-size="24px" color="#333333" font-weight="bold" align="center">
+          Welcome to Our Platform!
+        </mj-text>
+        <mj-text font-size="16px" color="#555555" line-height="24px" padding-top="20px">
+          Thank you for joining us. We're excited to have you on board and can't wait to help you get started with your journey.
+        </mj-text>
+        <mj-text font-size="16px" color="#555555" line-height="24px" padding-top="10px">
+          Click the button below to complete your account setup and explore all the features we have to offer.
+        </mj-text>
+        <mj-button background-color="#007bff" color="#ffffff" font-size="16px" padding-top="30px" href="https://example.com/get-started">
+          Get Started
+        </mj-button>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
